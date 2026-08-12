@@ -1,0 +1,38 @@
+* {
+    box-sizing: border-box;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background-color: rgba(228, 74, 14, 0.781);
+    margin: 0;
+}
+
+h4 {
+    text-align: center;
+    color: white;
+}
+
+.background-img {
+    background-image: url("restaurant.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+}
+
+.nav-btn {
+  background-color: black;
+  color: white;
+  width: 100px;
+  height: 50px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.nav-btn:hover {
+  background-color: grey;
+}
